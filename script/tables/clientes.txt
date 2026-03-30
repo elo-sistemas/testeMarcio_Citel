@@ -1,0 +1,50 @@
+CREATE TABLE clientes (
+    codigo BigSerial NOT NULL,
+    nome VARCHAR(100) NOT NULL,
+    cidade VARCHAR(100) NOT NULL,
+    uf CHAR(2) NOT NULL,
+    CONSTRAINT pk_codigo PRIMARY KEY (codigo)
+
+) Without Oids;
+
+CREATE INDEX idx_clientes_nome ON clientes(nome);
+CREATE INDEX idx_clientes_cidade ON clientes(cidade);
+
+Comment on table "clientes" is 'Armazena os dados cadastrais dos cliente.';
+Comment on column "clientes"."codigo" is 'Identificador único do cliente.';
+Comment on column "clientes"."nome" is 'Nome do cliente.';
+Comment on column "clientes"."cidade" is 'Cidade do cliente.';
+Comment on column "clientes"."uf" is 'Unidade Federativa (UF) do cliente.';
+----------------------------------------------------------------------------------------------------------------------
+
+INSERT INTO clientes (nome, cidade, uf) VALUES
+('João Silva', 'São Paulo', 'SP'),
+('Maria Oliveira', 'Rio de Janeiro', 'RJ'),
+('Carlos Souza', 'Belo Horizonte', 'MG'),
+('Ana Pereira', 'Curitiba', 'PR'),
+('Pedro Santos', 'Porto Alegre', 'RS'),
+('Juliana Costa', 'Salvador', 'BA'),
+('Marcos Ferreira', 'Fortaleza', 'CE'),
+('Fernanda Almeida', 'Recife', 'PE'),
+('Ricardo Gomes', 'Brasília', 'DF'),
+('Patrícia Ribeiro', 'Goiânia', 'GO'),
+('Lucas Martins', 'Campinas', 'SP'),
+('Camila Rocha', 'Niterói', 'RJ'),
+('Bruno Carvalho', 'Uberlândia', 'MG'),
+('Aline Barros', 'Londrina', 'PR'),
+('Rafael Dias', 'Caxias do Sul', 'RS'),
+('Daniela Teixeira', 'Feira de Santana', 'BA'),
+('Gustavo Moreira', 'Juazeiro do Norte', 'CE'),
+('Larissa Correia', 'Olinda', 'PE'),
+('Felipe Mendes', 'Taguatinga', 'DF'),
+('Renata Cardoso', 'Anápolis', 'GO'),
+('Eduardo Batista', 'Santos', 'SP'),
+('Beatriz Nunes', 'Petrópolis', 'RJ'),
+('Thiago Freitas', 'Contagem', 'MG'),
+('Carolina Lopes', 'Maringá', 'PR'),
+('André Castro', 'Pelotas', 'RS'),
+('Vanessa Araújo', 'Ilhéus', 'BA'),
+('Diego Farias', 'Sobral', 'CE'),
+('Priscila Melo', 'Caruaru', 'PE'),
+('Leonardo Pinto', 'Ceilândia', 'DF'),
+('Tatiane Duarte', 'Rio Verde', 'GO');

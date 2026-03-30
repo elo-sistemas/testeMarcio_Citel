@@ -1,0 +1,114 @@
+unit uFunctions;
+
+interface
+
+uses
+  System.Classes, FireDAC.Stan.Intf, FireDAC.Stan.Option,
+  FireDAC.Stan.Error, FireDAC.UI.Intf, FireDAC.Phys.Intf, FireDAC.Stan.Def,
+  FireDAC.Stan.Pool, FireDAC.Stan.Async, FireDAC.Phys, System.SysUtils,
+  Data.DB, FireDAC.Comp.Client, System.IniFiles, FireDAC.Phys.FBDef,
+  FireDAC.Phys.IBBase, FireDAC.Phys.FB,   FireDAC.Stan.Param,
+  FireDAC.DatS, FireDAC.DApt.Intf, FireDAC.Comp.DataSet, FireDAC.ConsoleUI.Wait,
+  FireDAC.DApt, FireDAC.VCLUI.Wait, VCL.Forms, Vcl.Dialogs, FireDAC.Phys.PG;
+
+type
+    TConnection = class
+    private
+
+    conn: TFDConnection;
+
+    public
+      class procedure CarregarConfig(Connection: TFDConnection);
+      class function CreateConnection: TFDConnection;
+      class function GetGenID(strCampo: String; strTabela: String): Integer;
+      class function LerIni(Chave1, Chave2: String; ValorPadrao: String = ''): String;
+      class function fnc_BaseUrl: String;
+
+    end;
+
+implementation
+
+{ TFunctions }
+
+
+{ TConnection }
+
+class procedure TConnection.CarregarConfig(Connection: TFDConnection);
+
+var
+   LParametro,
+   LArq_ini: String;
+   LIni: TIniFile;
+   Def: IFDStanConnectionDef;
+
+begin
+   FDManager.Active := True;
+
+
+
+   {[banco]
+Port=5432
+Database=teste_marcio
+User_Name=postgres
+Password=8520
+Local=localhost}
+
+
+   //Arquivo de configuração
+   LArq_ini := ExtractFilePath(ParamStr(0)) + 'conexao.ini';
+   if not FileExists(LArq_ini) then
+      raise Exception.Create('Arquivo de configuração não encontrado: ' + LArq_ini);
+
+   LIni := TIniFile.Create(LArq_ini);
+   try
+      if FDManager.ConnectionDefs.FindConnectionDef('PG_Pooled') = nil then
+      begin
+         Def := FDManager.ConnectionDefs.AddConnectionDef;
+         Def.Name := 'PG_Pooled';
+         Def.Params.Values['DriverID']  := 'PG';
+         Def.Params.Values['Port']      := LIni.ReadString('banco', 'Port', '');
+         Def.Params.Values['Database']  := LIni.ReadString('banco', 'Database', '');
+         Def.Params.Values['User_Name'] := LIni.ReadString('banco', 'User_Name', '');
+         Def.Params.Values['Password']  := LIni.ReadString('banco', 'Password', '');
+         Def.Params.Values['Local']     := LIni.ReadString('banco', 'Local', '');
+
+         // Ativa Pooling
+         Def.Params.Values['Pooled'] := 'True';
+         Def.Params.Values['POOL_MaximumItems'] := '50';
+         Def.Params.Values['POOL_ExpireTimeout'] := '30000';
+
+      end;
+
+    // Sempre aponta a FDConnection para a definição
+    Connection.ConnectionDefName := 'PG_Pooled';
+    Connection.LoginPrompt := False;
+   finally
+      LIni.Free;
+
+   end;
+
+end;
+
+end;
+
+class function TConnection.CreateConnection: TFDConnection;
+begin
+
+end;
+
+class function TConnection.fnc_BaseUrl: String;
+begin
+
+end;
+
+class function TConnection.GetGenID(strCampo, strTabela: String): Integer;
+begin
+
+end;
+
+class function TConnection.LerIni(Chave1, Chave2, ValorPadrao: String): String;
+begin
+
+end;
+
+end.

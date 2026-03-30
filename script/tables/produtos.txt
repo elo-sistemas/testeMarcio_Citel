@@ -1,0 +1,46 @@
+CREATE TABLE produtos (
+    codigo BigSerial NOT NULL,
+    descricao VARCHAR(150) NOT NULL,
+    preco_venda NUMERIC(15,2) NOT NULL Check (preco_venda >= 0.0),
+    CONSTRAINT pk_codigo_produto PRIMARY KEY (codigo)
+
+) Without Oids;
+
+CREATE INDEX idx_produtos_descricao ON produtos(descricao);
+Comment on table "produtos" is 'Armazena os dados cadastrais dos produtos.';
+Comment on column "produtos"."codigo" is 'Identificador único do produto.';
+Comment on column "produtos"."descricao" is 'Nome do produto.';
+Comment on column "produtos"."preco_venda" is 'Preço de venda do produto';
+-------------------------------------------------------------------------------------------
+
+INSERT INTO produtos (codigo, descricao, preco_venda) VALUES
+(1, 'Notebook Dell Inspiron 15', 3500.00),
+(2, 'Mouse Sem Fio Logitech M170', 120.00),
+(3, 'Teclado Mecânico RGB Redragon', 280.00),
+(4, 'Monitor 24" LG Full HD', 950.00),
+(5, 'Impressora HP Deskjet Ink Advantage', 650.00),
+(6, 'Cadeira Gamer ThunderX3', 1200.00),
+(7, 'Mesa para Escritório 120cm', 800.00),
+(8, 'HD Externo Seagate 1TB', 400.00),
+(9, 'SSD Kingston 480GB SATA', 350.00),
+(10, 'Pen Drive Sandisk 64GB USB 3.0', 60.00),
+(11, 'Webcam Logitech C920 Full HD', 220.00),
+(12, 'Headset Gamer HyperX Cloud Stinger', 300.00),
+(13, 'Caixa de Som JBL Go 3 Bluetooth', 180.00),
+(14, 'Roteador TP-Link Dual Band AC1200', 270.00),
+(15, 'Switch TP-Link 8 Portas Gigabit', 150.00),
+(16, 'Placa de Vídeo GTX 1660 6GB', 1800.00),
+(17, 'Memória RAM Corsair 8GB DDR4', 200.00),
+(18, 'Processador Intel Core i5 10400', 1500.00),
+(19, 'Fonte Corsair 500W 80 Plus', 250.00),
+(20, 'Gabinete ATX com Lateral em Vidro', 300.00),
+(21, 'Cooler para CPU Universal', 90.00),
+(22, 'Pasta Térmica Implastec', 25.00),
+(23, 'Filtro de Linha 5 Tomadas', 70.00),
+(24, 'Adaptador USB-C para USB 3.0', 55.00),
+(25, 'Carregador Universal para Notebook', 140.00),
+(26, 'Suporte Articulado para Monitor', 130.00),
+(27, 'Base Refrigerada para Notebook', 85.00),
+(28, 'Mousepad Gamer Grande', 45.00),
+(29, 'Cabo HDMI 2 Metros', 35.00),
+(30, 'Extensão Elétrica 5 Metros', 65.00);

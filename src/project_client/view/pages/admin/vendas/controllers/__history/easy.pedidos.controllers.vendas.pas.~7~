@@ -1,0 +1,42 @@
+unit easy.pedidos.controllers.vendas;
+
+interface
+
+uses
+  easy.pedidos.model.vendas,
+  easy.pedidos.dao.vendas;
+
+type
+  TVendasControllers = class
+
+  private
+    {private declarations}
+    FDAOVendas: TDaoVendas;
+
+  public
+    {public declarations}
+    constructor Create(ADAOVendas: TDaoVendas);
+    procedure prc_Insert(AEntidade: TVendas; Itens: TObjectList<TPedidosItens>);
+
+  end;
+
+
+
+implementation
+
+{ TVendasControllers }
+
+constructor TVendasControllers.Create(ADAOVendas: TDaoVendas);
+begin
+   FDAOVendas := ADAOVendas;
+
+end;
+
+procedure TVendasControllers. prc_Insert(AEntidade: TVendas; Itens: TObjectList<TPedidosItens>);
+begin
+   if AEntidade.numero_pedido = 0 then
+      FDAOVendas.prc_Insert(AEntidade, itens);
+
+end;
+
+end.

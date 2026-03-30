@@ -1,0 +1,46 @@
+CREATE TABLE pedidos_itens (
+    id INTEGER NOT NULL,
+    numero_pedido INTEGER NOT NULL,
+    codigo_produto INTEGER NOT NULL,
+    quantidade NUMERIC(15,3) NOT NULL,
+    valor_unitario NUMERIC(15,2) NOT NULL NOT NULL Check (valor_unitario >= 0.0),
+    valor_total NUMERIC(15,2)  NOT NULL NOT NULL Check (valor_total >= 0.0),
+    
+    CONSTRAINT pk_pedidos_itens primary key (id),
+    CONSTRAINT fk_itens_pedidos FOREIGN KEY (numero_pedido) REFERENCES pedidos(numero_pedido) ON DELETE CASCADE,
+    CONSTRAINT fk_itens_produtos FOREIGN KEY (codigo_produto) REFERENCES produtos(codigo)
+);
+
+CREATE INDEX idx_itens_pedido ON pedidos_itens(numero_pedido);
+CREATE INDEX idx_itens_produto ON pedidos_itens(codigo_produto);
+
+Comment on table "pedidos_itens" is 'Armazena os produtos dos pedidos realizados pelos clientes.';
+Comment on column "pedidos_itens"."id" is 'Identificador único dos itens do pedido.';
+Comment on column "pedidos_itens"."numero_pedido" is 'Identificador único do pedido -  tabela (pedidos).';
+Comment on column "pedidos_itens"."codigo_produto" is 'Identificador dos produtos - tabela (produtos).';
+Comment on column "pedidos_itens"."quantidade" is 'Quantidade pedida.';
+Comment on column "pedidos_itens"."valor_unitario" is 'Valor unitário do item.';
+Comment on column "pedidos_itens"."valor_total" is 'Valor total do item (quantidade * valor unitário).';
+---------------------------------------------------------------------------------------------------------------
+
+CREATE SEQUENCE SQ_pedidoItem
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+---------------------------------------------	
+CREATE OR REPLACE FUNCTION FNC_retorna_id_pedido_item()
+RETURNS TRIGGER AS $$
+BEGIN
+    NEW.id := nextval('SQ_pedidoItem');
+    RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+----------------------------------------------
+
+CREATE TRIGGER TRG_pedidoItem
+BEFORE INSERT ON pedidos_itens
+FOR EACH ROW
+EXECUTE FUNCTION FNC_retorna_id_pedido_item();
+------------------------------------------------

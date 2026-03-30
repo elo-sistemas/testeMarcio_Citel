@@ -1,0 +1,26 @@
+unit easy.pedidos.model.vendas;
+
+interface
+
+type
+  TVendas = class
+
+    private
+    Fnumero_pedido: integer;
+    Fcodigo_cliente: integer;
+    Fvalor_total: double;
+    Fdata_emissao: TDateTime;
+      {private declarations}
+
+    public
+      {public declarations}
+      property numero_pedido: integer read Fnumero_pedido write Fnumero_pedido;
+      property codigo_cliente: integer read Fcodigo_cliente write Fcodigo_cliente;
+      property data_emissao: TDateTime read Fdata_emissao write Fdata_emissao;
+      property valor_total: double read Fvalor_total write Fvalor_total;
+
+  end;
+
+implementation
+
+end.

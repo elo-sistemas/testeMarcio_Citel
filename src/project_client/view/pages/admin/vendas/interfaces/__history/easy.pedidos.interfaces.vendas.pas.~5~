@@ -1,0 +1,24 @@
+unit easy.pedidos.interfaces.vendas;
+
+interface
+
+uses
+  easy.pedidos.model.vendas,
+  System.Generics.Collections;
+
+type
+  IVendas<T> = interface
+     ['{E3BD30A5-A057-40C6-8611-E5230EB40212}']
+
+     procedure prc_Insert(AEntidade: T; Itens: TObjectList<TPedidoItem>);
+     procedure prc_Update(AEntidade: T);
+     procedure prc_Delete(ACodigo: Integer);
+     function fnc_GetById(ACodigo: Integer): TVendas;
+
+     function fnc_GetVendas: IVendas<T>;
+
+  end;
+
+implementation
+
+end.

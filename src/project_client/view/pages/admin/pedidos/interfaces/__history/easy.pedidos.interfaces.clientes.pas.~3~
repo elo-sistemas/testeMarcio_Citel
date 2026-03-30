@@ -1,0 +1,20 @@
+unit easy.pedidos.interfaces.clientes;
+
+interface
+
+uses
+  System.JSON;
+
+type
+  IClientes<T> = interface
+     ['{AABADDDC-5B68-4092-8C97-800051F5074C}']
+     procedure prc_Insert(ACliente: T);
+     procedure prc_Update(ACliente: T);
+     procedure prc_Delete(ACodigo: Integer);
+     function fnc_GetById(ACodigo: Integer): TJSONObject;
+
+  end;
+
+implementation
+
+end.

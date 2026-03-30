@@ -1,0 +1,24 @@
+unit easy.pedidos.interfaces.produtos;
+
+interface
+
+uses
+  easy.pedidos.model.produtos;
+
+type
+  IProdutos<T> = interface
+     ['{49B98F71-CCC3-42C2-9CAD-035BCD045F2E}']
+     procedure prc_Insert(AEntidade: T);
+     procedure prc_Update(AEntidade: T);
+     procedure prc_Delete(ACodigo: Integer);
+     function fnc_GetById(ACodigo: Integer): TProdutos;
+
+     function fnc_GetCliente: IClientes<T>;
+
+  end;
+
+
+
+implementation
+
+end.

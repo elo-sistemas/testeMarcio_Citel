@@ -1,0 +1,63 @@
+unit easy.pedidos.controllers.produtos;
+
+interface
+
+
+uses
+  easy.pedidos.model.produtos,
+  easy.pedidos.dao.produtos;
+
+type
+  TProdutosControllers = class
+
+  private
+    {private declarations}
+    FDAOProdutos: TDaoProdutos;
+
+  public
+    {public declarations}
+    constructor Create(ADAOProdutos: TDaoProdutos);
+
+    procedure prc_Insert(AEntidade: TProdutos);
+    procedure prc_Update(AEntidade: TProdutos);
+    procedure prc_Delete(ACodigo: Integer);
+    function fnc_GetById(ACodigo: Integer): TProdutos;
+
+  end;
+
+implementation
+
+{ TProdutosControllers }
+
+constructor TProdutosControllers.Create(ADAOProdutos: TDaoProdutos);
+begin
+   FDAOProdutos := ADAOProdutos;
+
+end;
+
+function TProdutosControllers.fnc_GetById(ACodigo: Integer): TProdutos;
+begin
+
+end;
+
+procedure TProdutosControllers.prc_Delete(ACodigo: Integer);
+begin
+   FDAOProdutos.prc_Delete(ACodigo);
+
+end;
+
+procedure TProdutosControllers.prc_Insert(AEntidade: TProdutos);
+begin
+   if AEntidade.Codigo = 0 then
+      FDAOProdutos.prc_Insert(AEntidade)
+
+end;
+
+procedure TProdutosControllers.prc_Update(AEntidade: TProdutos);
+begin
+   if AEntidade.Codigo > 0 then
+      FDAOProdutos.prc_Update(AEntidade)
+
+end;
+
+end.

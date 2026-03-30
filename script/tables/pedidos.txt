@@ -1,0 +1,17 @@
+CREATE TABLE pedidos (
+    numero_pedido BigSerial NOT NULL,
+    codigo_cliente Bigint NOT NULL,
+    data_emissao DATE NOT NULL,
+    valor_total NUMERIC(15,2)  NOT NULL Check (valor_total >= 0.0),
+    CONSTRAINT pk_numero_pedido PRIMARY KEY (numero_pedido),
+    CONSTRAINT fk_pedidos_cliente FOREIGN KEY (codigo_cliente) REFERENCES clientes(codigo)
+) Without Oids;
+
+CREATE INDEX idx_pedidos_cliente ON pedidos(codigo_cliente);
+CREATE INDEX idx_pedidos_data ON pedidos(data_emissao);
+
+Comment on table "pedidos" is 'Armazena os pedidos realizados pelos clientes.';
+Comment on column "pedidos"."numero_pedido" is 'Identificador único do pedido.';
+Comment on column "pedidos"."codigo_cliente" is 'Identificador único do cliente na tabela clientes.';
+Comment on column "pedidos"."data_emissao" is 'Data de emissão do pedidoo.';
+Comment on column "pedidos"."valor_total" is 'Valor total do pedido que é a somatória dos itens do pedido.';

@@ -1,0 +1,7 @@
+object easyFramePedidosPadrao: TeasyFramePedidosPadrao
+  Left = 0
+  Top = 0
+  Width = 817
+  Height = 466
+  TabOrder = 0
+end

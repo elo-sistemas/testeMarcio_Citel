@@ -1,0 +1,26 @@
+unit easy.frame.pedidos.padrao;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes,
+  Vcl.Graphics, Vcl.Controls, Vcl.Forms, Vcl.Dialogs;
+
+type
+  TOnVoltarMenu = procedure of object;
+
+  TeasyFramePedidosPadrao = class(TFrame)
+  private
+    FOnVoltarMenu: TOnVoltarMenu;
+    { Private declarations }
+  public
+    { Public declarations }
+    property OnVoltarMenu: TOnVoltarMenu read FOnVoltarMenu write FOnVoltarMenu;
+
+  end;
+
+implementation
+
+{$R *.dfm}
+
+end.

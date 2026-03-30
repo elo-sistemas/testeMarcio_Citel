@@ -1,0 +1,7 @@
+object FramePadrao: TFramePadrao
+  Left = 0
+  Top = 0
+  Width = 721
+  Height = 483
+  TabOrder = 0
+end

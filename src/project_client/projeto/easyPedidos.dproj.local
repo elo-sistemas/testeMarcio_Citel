@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/11/02 12:21:43.000.639,=C:\Users\mcami\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/02 12:21:58.000.144,=C:\Users\mcami\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/02/03 13:13:08.000.305,=C:\Users\mcami\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/02/03 14:58:18.000.636,=C:\Users\mcami\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/03/26 10:59:54.000.451,=C:\Users\mcami\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/03/26 11:01:52.000.394,C:\Users\mcami\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.dfm=D:\testeMarcio\src\project_client\view\pages\admin\easy.view.pedidos.menu.principal.dfm</Transaction>
+    <Transaction>2026/03/26 11:01:52.000.394,C:\Users\mcami\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas=D:\testeMarcio\src\project_client\view\pages\admin\easy.view.pedidos.menu.principal.pas</Transaction>
+    <Transaction>2026/03/26 11:02:07.000.549,C:\Users\mcami\OneDrive\Documentos\Embarcadero\Studio\Projects\Project1.dproj=D:\testeMarcio\src\project_client\projeto\easyPedidos.dproj</Transaction>
+    <Transaction>2026/03/26 14:45:07.000.882,=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/26 14:46:46.000.830,D:\testeMarcio\src\project_client\projeto\Unit1.pas=D:\testeMarcio\src\project_client\view\pages\templates\easy.frame.pedidos.padrao.pas</Transaction>
+    <Transaction>2026/03/26 14:46:46.000.830,D:\testeMarcio\src\project_client\projeto\Unit1.dfm=D:\testeMarcio\src\project_client\view\pages\templates\easy.frame.pedidos.padrao.dfm</Transaction>
+    <Transaction>2026/03/26 14:47:58.000.837,=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/26 14:48:32.000.550,D:\testeMarcio\src\project_client\projeto\Unit1.pas=D:\testeMarcio\src\project_client\view\pages\admin\pedidos\easy.frame.pedidos.pas</Transaction>
+    <Transaction>2026/03/26 14:48:32.000.550,D:\testeMarcio\src\project_client\projeto\Unit1.dfm=D:\testeMarcio\src\project_client\view\pages\admin\pedidos\easy.frame.pedidos.dfm</Transaction>
+    <Transaction>2026/03/26 14:51:23.000.041,=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/26 14:51:49.000.993,D:\testeMarcio\src\project_client\projeto\Unit1.pas=D:\testeMarcio\utils\uFrameManager.pas</Transaction>
+    <Transaction>2026/03/26 15:29:34.000.658,=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/26 15:29:49.000.872,D:\testeMarcio\src\project_client\projeto\Unit1.pas=D:\testeMarcio\utils\uFunctions.pas</Transaction>
+    <Transaction>2026/03/27 11:09:55.000.530,=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/27 11:12:48.000.906,D:\testeMarcio\src\project_client\view\pages\admin\pedidos\interfaces\easy.pedidos.IClientes.pas=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/27 11:15:19.000.160,D:\testeMarcio\src\project_client\view\pages\admin\pedidos\interfaces\easy.pedidos.interfaces.clientes.pas=D:\testeMarcio\src\project_client\view\pages\admin\pedidos\interfaces\easy.pedidos.IClientes.pas</Transaction>
+    <Transaction>2026/03/27 11:20:22.000.196,=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/27 11:20:47.000.942,D:\testeMarcio\src\project_client\view\pages\admin\pedidos\model\easy.pedidos.model.clientes.pas=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/27 11:24:29.000.353,=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/27 11:25:10.000.436,D:\testeMarcio\src\project_client\view\pages\admin\pedidos\dao\easy.pedidos.dao.clientes.pas=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/27 13:15:04.000.589,=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/27 13:15:56.000.369,D:\testeMarcio\src\project_client\view\pages\admin\produtos\model\easy.pedidos.model.produtos.pas=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/27 15:24:06.000.601,=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/27 15:24:49.000.326,D:\testeMarcio\src\project_client\view\pages\admin\pedidos\controllers\easy.pedidos.controllers.clientespas.pas=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/27 15:25:12.000.308,D:\testeMarcio\src\project_client\view\pages\admin\pedidos\controllers\easy.pedidos.controllers.clientes.pas=D:\testeMarcio\src\project_client\view\pages\admin\pedidos\controllers\easy.pedidos.controllers.clientespas.pas</Transaction>
+    <Transaction>2026/03/27 15:57:43.000.745,=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/27 15:58:23.000.146,D:\testeMarcio\src\project_client\view\pages\admin\produtos\interfaces\easy.pedidos.interfaces.produtos.pas=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/27 16:00:34.000.938,=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/27 16:01:00.000.288,D:\testeMarcio\src\project_client\view\pages\admin\produtos\dao\easy.pedidos.dao.produtos.pas=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/27 16:19:31.000.398,=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/27 16:20:17.000.255,D:\testeMarcio\src\project_client\view\pages\admin\produtos\controllers\easy.pedidos.controllers.produtos.pas=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/28 09:47:36.000.403,=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/28 09:48:42.000.779,D:\testeMarcio\src\project_client\projeto\Unit1.pas=D:\testeMarcio\src\project_client\view\pages\admin\vendas\model\easy.pedidos.vendas.interfaces.pas</Transaction>
+    <Transaction>2026/03/28 09:49:25.000.903,D:\testeMarcio\src\project_client\view\pages\admin\vendas\model\easy.pedidos.vendas.interfaces.pas=D:\testeMarcio\src\project_client\view\pages\admin\vendas\model\easy.pedidos.model.vendas.pas.pas</Transaction>
+    <Transaction>2026/03/28 09:52:27.000.289,=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/28 09:52:57.000.249,D:\testeMarcio\src\project_client\projeto\Unit1.pas=D:\testeMarcio\src\project_client\view\pages\admin\vendas\interfaces\easy.pedidos.vendas.interfaces.pas</Transaction>
+    <Transaction>2026/03/28 09:53:22.000.881,D:\testeMarcio\src\project_client\view\pages\admin\vendas\interfaces\easy.pedidos.vendas.interfaces.pas=D:\testeMarcio\src\project_client\view\pages\admin\vendas\interfaces\easy.pedidos.interfaces.vendas.pas</Transaction>
+    <Transaction>2026/03/28 09:54:43.000.913,D:\testeMarcio\src\project_client\view\pages\admin\vendas\model\easy.pedidos.model.vendas.pas.pas=D:\testeMarcio\src\project_client\view\pages\admin\vendas\model\easy.pedidos.model.vendas.pas</Transaction>
+    <Transaction>2026/03/28 09:55:44.000.420,=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/28 09:56:06.000.846,D:\testeMarcio\src\project_client\projeto\Unit1.pas=D:\testeMarcio\src\project_client\view\pages\admin\vendas\dao\easy.pedidos.dao.vendas.pas</Transaction>
+    <Transaction>2026/03/28 10:04:06.000.624,=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/28 10:04:45.000.653,D:\testeMarcio\src\project_client\projeto\Unit1.pas=D:\testeMarcio\src\project_client\view\pages\admin\vendas\controllers\easy.pedidos.controllers.vendas.pas</Transaction>
+    <Transaction>2026/03/28 11:44:30.000.418,=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+    <Transaction>2026/03/28 11:44:57.000.609,D:\testeMarcio\src\project_client\view\pages\admin\vendas\model\easy.pedidos.itens.model.vendas.pas=D:\testeMarcio\src\project_client\projeto\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>
